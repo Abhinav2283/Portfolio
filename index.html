@@ -1,0 +1,623 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Abhinav Srivastav — Web Developer & Full-Stack Developer</title>
+<meta name="description" content="Abhinav Srivastav — Full-Stack Web Developer & Computer Science student building modern web experiences with React, Python/Flask, MySQL and AI integration.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-mode="dev">
+
+<div id="cursor-glow"></div>
+<div id="dev-cursor" aria-hidden="true">
+  <span class="cursor-ring" id="cursor-ring"></span>
+  <span class="cursor-dot" id="cursor-dot"></span>
+</div>
+<div id="reg-cursor" aria-hidden="true">
+  <span class="reg-ring reg-c"></span>
+  <span class="reg-ring reg-m"></span>
+  <span class="reg-ring reg-y"></span>
+  <span class="reg-cross"></span>
+</div>
+
+<!-- printing-press mode transition -->
+<div id="mode-transition" aria-hidden="true">
+  <div class="press-bar bar-c"></div>
+  <div class="press-bar bar-m"></div>
+  <div class="press-bar bar-y"></div>
+  <div class="press-bar bar-k"></div>
+</div>
+
+<nav id="site-nav">
+  <div class="wrap">
+    <div class="logo">ABHINAV<span>.</span></div>
+
+    <div class="navlinks navlinks-dev desktop-links">
+      <a href="#about">About</a>
+      <a href="#work">Projects</a>
+      <a href="#stack">Skills</a>
+      <a href="#experience">Experience</a>
+      <a href="#education">Education</a>
+      <a href="#contact">Contact</a>
+      <a href="mailto:toabhinav2008@gmail.com" class="resume-btn">Hire me</a>
+    </div>
+
+    <div class="navlinks navlinks-design desktop-links">
+      <a href="#d-work">Work</a>
+      <a href="#d-craft">Craft</a>
+      <a href="#d-process">Process</a>
+      <a href="#d-contact">Contact</a>
+      <a href="mailto:toabhinav2008@gmail.com" class="resume-btn">Hire me</a>
+    </div>
+
+    <button id="mode-toggle" class="mode-toggle" type="button" aria-label="Switch to graphic design portfolio">
+      <svg class="toggle-icon icon-code" viewBox="0 0 24 24" fill="none"><path d="M8 4L2 12L8 20" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M16 4L22 12L16 20" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <svg class="toggle-icon icon-brush" viewBox="0 0 24 24" fill="none"><path d="M4 20c0-3 2-5 5-5s5 2 5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M9.5 15L18 4.5c.8-1 2.3-1 3 0 .8 1 .6 2.4-.4 3.2L11 15" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="7" cy="19" r="1.4" fill="currentColor"/></svg>
+      <span class="toggle-label">
+        <span class="toggle-word word-design">Design mode</span>
+        <span class="toggle-word word-dev">Dev mode</span>
+      </span>
+    </button>
+
+    <button id="hamburger" class="hamburger" type="button" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<div id="mobile-panel" class="mobile-panel">
+  <div class="navlinks-dev-mobile">
+    <a href="#about">About</a>
+    <a href="#work">Projects</a>
+    <a href="#stack">Skills</a>
+    <a href="#experience">Experience</a>
+    <a href="#education">Education</a>
+    <a href="#contact">Contact</a>
+    <a href="mailto:toabhinav2008@gmail.com">Hire me →</a>
+  </div>
+  <div class="navlinks-design-mobile" style="display:none;">
+    <a href="#d-work">Work</a>
+    <a href="#d-craft">Craft</a>
+    <a href="#d-process">Process</a>
+    <a href="#d-contact">Contact</a>
+    <a href="mailto:toabhinav2008@gmail.com">Hire me →</a>
+  </div>
+</div>
+
+<div id="dev-view" class="view is-active">
+
+<div id="bg-scene" aria-hidden="true">
+  <div class="blob blob-1"></div>
+  <div class="blob blob-2"></div>
+  <div class="blob blob-3"></div>
+  <div class="grid-overlay"></div>
+</div>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="hero-copy">
+      <div class="badge-row">
+        <span class="open-badge"><span class="dot"></span>Open to work</span>
+        <span class="hero-eyebrow">Delhi, India · B.Tech CSE, 2026</span>
+      </div>
+
+      <h1 class="kinetic" id="kinetic-title" aria-label="Abhinav Srivastav"></h1>
+
+      <p class="hero-role">Web Developer <span class="sep">|</span> Full-Stack Developer <span class="sep">|</span> AI Integration &amp; Automation</p>
+
+      <div class="role-line"><span id="role-text"></span><span class="cursor-blink"></span></div>
+
+      <p class="hero-sub">B.Tech Computer Science student who builds full-stack web apps end to end — from database schema to pixel-level UI — and connects them with AI APIs and automation workflows. Comfortable across React, Python/Flask, MySQL and REST APIs, with a recruiter's eye for what actually gets shipped.</p>
+
+      <div class="hero-cta">
+        <a href="#work" class="btn btn-primary">View Projects →</a>
+        <a href="#contact" class="btn btn-ghost">Contact Me</a>
+      </div>
+    </div>
+
+    <div class="hero-3d" id="hero-3d" aria-hidden="true">
+      <div class="hero-3d-stage" id="hero-3d-stage">
+        <div class="core-ring"></div>
+        <div class="floaty f1"><span class="fy-icon">&lt;/&gt;</span><span class="fy-label">React.js</span></div>
+        <div class="floaty f2"><span class="fy-icon">AI</span><span class="fy-label">API</span></div>
+        <div class="floaty f3"><span class="fy-icon">⚡</span><span class="fy-label">Flask</span></div>
+        <div class="floaty f4"><span class="fy-icon">DB</span><span class="fy-label">MySQL</span></div>
+        <div class="floaty f5"><span class="fy-icon">{ }</span><span class="fy-label">REST API</span></div>
+      </div>
+    </div>
+  </div>
+  <div class="scroll-hint"><div class="bar"></div>scroll</div>
+</header>
+
+<div class="marquee-band">
+  <div class="marquee-track" id="marquee-track"></div>
+</div>
+
+<section id="impact">
+  <div class="wrap">
+    <div class="section-label reveal">Impact</div>
+    <div class="stats-grid reveal">
+      <div class="stat-card">
+        <div class="stat-num" data-count="4">0</div>
+        <div class="stat-label">full-stack projects shipped</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-num" data-count="70" data-suffix="+">0</div>
+        <div class="stat-label">candidates placed as a technical recruiter</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-num" data-count="2026">0</div>
+        <div class="stat-label">graduating, B.Tech Computer Science</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <div class="wrap">
+    <div class="section-label reveal">About</div>
+    <h2 class="section-title reveal">Developer first, recruiter-minded</h2>
+    <div class="about-grid">
+      <div class="about-text reveal">
+        <p>I'm a final-year <strong>Computer Science Engineering</strong> student who spends most of my time building full-stack web applications — React on the front end, Python/Flask and MySQL underneath, tied together with REST APIs. I like the part of development where a feature actually gets used, not just demoed.</p>
+        <p>A few months spent as a <strong>Technical Recruiter</strong> gave me a side of the industry most developers don't see early — how teams actually evaluate candidates, what makes a resume or a project stand out, and how technical and business requirements get translated into a hiring decision. That's shaped how I build: with attention to what's actually useful, not just what's technically impressive.</p>
+        <p>Lately I've been going deeper into <strong>AI integration and automation</strong> — connecting LLM APIs and automation tools like n8n into real applications, rather than treating AI as a separate skill from web development.</p>
+      </div>
+      <div class="about-points reveal">
+        <div class="about-point">
+          <div class="ap-icon">FS</div>
+          <div><div class="ap-title">Full-stack development</div><div class="ap-desc">React front ends, Flask/Python back ends, MySQL data layer.</div></div>
+        </div>
+        <div class="about-point">
+          <div class="ap-icon">UI</div>
+          <div><div class="ap-title">UI/UX focused</div><div class="ap-desc">Interfaces that are responsive, readable and easy to ship fast.</div></div>
+        </div>
+        <div class="about-point">
+          <div class="ap-icon">AI</div>
+          <div><div class="ap-title">AI &amp; automation</div><div class="ap-desc">Integrating AI APIs and workflow automation into real products.</div></div>
+        </div>
+        <div class="about-point">
+          <div class="ap-icon">HR</div>
+          <div><div class="ap-title">Recruiter's perspective</div><div class="ap-desc">Understands both the technical build and the business ask.</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="work">
+  <div class="wrap">
+    <div class="section-label reveal">Selected work</div>
+    <h2 class="section-title reveal">Things I've built</h2>
+    <p class="section-sub reveal">4 live, shipped projects spanning full-stack apps, frontend builds and data dashboards. Filter by type below.</p>
+
+    <div class="filter-row reveal" id="filter-row">
+      <button class="filter-btn is-active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="live">Live</button>
+      <button class="filter-btn" data-filter="full-stack">Full-Stack</button>
+      <button class="filter-btn" data-filter="frontend">Frontend</button>
+      <button class="filter-btn" data-filter="data">Data</button>
+    </div>
+
+    <div class="project-grid" id="project-grid">
+      <!-- rendered by script.js from projectData -->
+    </div>
+  </div>
+</section>
+
+<!-- project details modal -->
+<div id="project-modal" class="modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modal-title-text">
+  <div class="modal-backdrop" data-close></div>
+  <div class="modal-panel">
+    <button class="modal-close" type="button" data-close aria-label="Close project details">✕</button>
+    <div class="modal-index"></div>
+    <h3 class="modal-title" id="modal-title-text"></h3>
+    <div class="modal-meta"></div>
+    <div class="modal-block modal-desc"><h4>Description</h4><p></p></div>
+    <div class="modal-block modal-problem"><h4>Problem statement</h4><p></p></div>
+    <div class="modal-block modal-solution"><h4>Solution</h4><p></p></div>
+    <div class="modal-block modal-features"><h4>Key features</h4><ul></ul></div>
+    <div class="modal-block modal-role"><h4>My role</h4><p></p></div>
+    <div class="modal-block modal-how"><h4>How it works</h4><ol></ol></div>
+    <div class="modal-block modal-tech"><h4>Technology stack</h4><div class="modal-tools"></div></div>
+    <div class="modal-block modal-learned"><h4>What I learned</h4><p></p></div>
+    <div class="modal-actions"></div>
+  </div>
+</div>
+
+<section id="stack">
+  <div class="wrap">
+    <div class="section-label reveal">Stack</div>
+    <h2 class="section-title reveal">Tools I build with</h2>
+    <p class="section-sub reveal">The technologies I actually use day to day, grouped by where they sit in the stack.</p>
+
+    <div class="skills-groups reveal">
+      <div class="skill-group">
+        <h3>Frontend</h3>
+        <div class="skill-chips">
+          <span class="skill-chip">HTML</span><span class="skill-chip">CSS</span><span class="skill-chip">JavaScript</span><span class="skill-chip">React.js</span>
+        </div>
+      </div>
+      <div class="skill-group">
+        <h3>Backend</h3>
+        <div class="skill-chips">
+          <span class="skill-chip">Python</span><span class="skill-chip">Flask</span><span class="skill-chip">REST APIs</span>
+        </div>
+      </div>
+      <div class="skill-group">
+        <h3>Database</h3>
+        <div class="skill-chips">
+          <span class="skill-chip">MySQL</span><span class="skill-chip">Database Design</span>
+        </div>
+      </div>
+      <div class="skill-group">
+        <h3>Tools</h3>
+        <div class="skill-chips">
+          <span class="skill-chip">Git</span><span class="skill-chip">GitHub</span><span class="skill-chip">VS Code</span>
+        </div>
+      </div>
+      <div class="skill-group">
+        <h3>Other</h3>
+        <div class="skill-chips">
+          <span class="skill-chip">Excel</span><span class="skill-chip">Data Visualization</span><span class="skill-chip">Debugging</span><span class="skill-chip">ATS Platforms</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="ai">
+  <div class="wrap">
+    <div class="ai-section reveal-scale">
+      <span class="ai-highlight">Full-Stack Development + AI Integration + Automation</span>
+      <h2 class="ai-statement">I don't just use AI. <span>I integrate it.</span></h2>
+      <p class="ai-support">I build applications that connect AI capabilities with real-world products, websites, APIs and automation workflows — building modern web applications and linking them to AI, APIs and automation to create smarter digital experiences.</p>
+
+      <div class="ai-columns">
+        <div class="ai-col">
+          <h4>AI &amp; Integration Skills</h4>
+          <div class="ai-chip-cloud">
+            <span class="ai-chip">AI API Integration</span>
+            <span class="ai-chip">Generative AI</span>
+            <span class="ai-chip">AI-Powered Web Apps</span>
+            <span class="ai-chip">LLM Integration</span>
+            <span class="ai-chip">AI Chatbot Development</span>
+            <span class="ai-chip">AI Automation</span>
+            <span class="ai-chip">AI Agents</span>
+            <span class="ai-chip">Prompt Engineering</span>
+            <span class="ai-chip">Workflow Automation</span>
+            <span class="ai-chip">AI-Assisted Development</span>
+          </div>
+        </div>
+        <div class="ai-col">
+          <h4>AI Models, Tools &amp; Automation</h4>
+          <div class="ai-chip-cloud">
+            <span class="ai-chip">OpenAI APIs</span>
+            <span class="ai-chip">Gemini APIs</span>
+            <span class="ai-chip">n8n</span>
+            <span class="ai-chip">Webhooks</span>
+            <span class="ai-chip">REST APIs</span>
+            <span class="ai-chip">JavaScript</span>
+            <span class="ai-chip">Python</span>
+            <span class="ai-chip">React.js</span>
+            <span class="ai-chip">Flask</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="ai-flow" id="ai-flow">
+        <div class="flow-node">User</div><div class="flow-arrow"></div>
+        <div class="flow-node">Frontend</div><div class="flow-arrow"></div>
+        <div class="flow-node">Backend</div><div class="flow-arrow"></div>
+        <div class="flow-node">AI API</div><div class="flow-arrow"></div>
+        <div class="flow-node">Database</div><div class="flow-arrow"></div>
+        <div class="flow-node">Response</div>
+      </div>
+
+      <div class="ai-usecases">
+        <div class="usecase-card"><h5>AI Chatbots</h5><p>Conversational interfaces wired to an LLM API for support or product Q&amp;A.</p></div>
+        <div class="usecase-card"><h5>Resume/Candidate Screening</h5><p>Using AI to speed up shortlisting, informed by real recruiting experience.</p></div>
+        <div class="usecase-card"><h5>Document Analysis</h5><p>Extracting and validating information from documents automatically.</p></div>
+        <div class="usecase-card"><h5>Workflow Automation</h5><p>Connecting apps and services with tools like n8n and webhooks.</p></div>
+        <div class="usecase-card"><h5>Intelligent Search</h5><p>Search experiences that understand intent, not just keywords.</p></div>
+        <div class="usecase-card"><h5>Recommendation Systems</h5><p>Suggesting relevant content or actions based on user behavior.</p></div>
+        <div class="usecase-card"><h5>Content Generation</h5><p>AI-assisted drafting integrated into a real product workflow.</p></div>
+        <div class="usecase-card"><h5>Personalized Experiences</h5><p>Tailoring what a user sees based on context and past activity.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="experience">
+  <div class="wrap">
+    <div class="section-label reveal">Experience</div>
+    <h2 class="section-title reveal">Where I've worked</h2>
+
+    <div class="timeline reveal">
+      <div class="tl-item">
+        <div class="tl-dot"></div>
+        <div class="tl-head">
+          <h3>Technical Recruiter — E-Solutions</h3>
+          <span class="tl-badge">6 Months</span>
+        </div>
+        <div class="tl-date">Jan 2026 – Jun 2026</div>
+        <ul>
+          <li>Managed high-volume IT recruitment pipelines end to end, from sourcing to candidate submission</li>
+          <li>Sourced and technically screened candidates across frontend, backend and full-stack roles</li>
+          <li>Achieved 70+ qualified candidate submissions within the role, managing hiring pipelines under time pressure</li>
+          <li>Used AI-powered automation tools to streamline candidate sourcing and reduce time-to-shortlist</li>
+        </ul>
+      </div>
+      <div class="tl-item">
+        <div class="tl-dot"></div>
+        <div class="tl-head">
+          <h3>Web Development Intern — NETCAMP</h3>
+          <span class="tl-badge">3 Months</span>
+        </div>
+        <div class="tl-date">Jan 2025 – Mar 2025</div>
+        <ul>
+          <li>Built responsive web pages and UI components using HTML, CSS, JavaScript and React.js</li>
+          <li>Integrated third-party REST APIs to extend application functionality and improve UI/UX performance</li>
+          <li>Contributed UI/UX improvements to existing pages based on usability review</li>
+          <li>Collaborated with the development team using Git for version control</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="education">
+  <div class="wrap">
+    <div class="section-label reveal">Education</div>
+    <h2 class="section-title reveal">The foundation</h2>
+
+    <div class="edu-card reveal">
+      <div class="edu-glyph">B.T</div>
+      <div>
+        <h3>B.Tech, Computer Science Engineering</h3>
+        <div class="edu-meta">Raj Kumar Goel Institute of Technology · 2022 – 2026 <span class="edu-cgpa">CGPA 7</span></div>
+        <div class="edu-course">
+          <span class="skill-chip">Data Structures</span>
+          <span class="skill-chip">Operating Systems</span>
+          <span class="skill-chip">Database Management Systems</span>
+          <span class="skill-chip">Computer Networks</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="section-label reveal" style="margin-top:64px;">Achievements</div>
+    <div class="achieve-grid reveal">
+      <div class="achieve-card">
+        <div class="achieve-icon">🧩</div>
+        <h4>Consistent DSA Practice</h4>
+        <p>Ongoing problem-solving on LeetCode and HackerRank.</p>
+      </div>
+      <div class="achieve-card">
+        <div class="achieve-icon">💡</div>
+        <h4>Hackathons &amp; Workshops</h4>
+        <p>Active participant in hackathons and technical workshops.</p>
+      </div>
+      <div class="achieve-card">
+        <div class="achieve-icon">🏆</div>
+        <h4>National Healthcare Event</h4>
+        <p>Led team to 1st place, Group Dance, Delhi.</p>
+      </div>
+      <div class="achieve-card">
+        <div class="achieve-icon">🥈</div>
+        <h4>District Level Athletics</h4>
+        <p>2nd position, District Level Athletics Championship.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="contact-section">
+  <div class="wrap">
+    <div class="contact-grid">
+      <div class="reveal">
+        <div class="section-label">Contact</div>
+        <h2 class="contact-headline">Let's build<br>something bold.</h2>
+        <p>Open to internships and entry-level developer roles — full-stack, frontend, or AI-integration focused. Reach out any way that's easiest.</p>
+        <div class="hire-cta">
+          <a href="mailto:toabhinav2008@gmail.com" class="btn btn-primary">Hire Me →</a>
+        </div>
+      </div>
+      <div class="contact-card reveal">
+        <div class="contact-links">
+          <a href="mailto:toabhinav2008@gmail.com">Email <span class="cl-arrow">↗</span></a>
+          <a href="tel:+917042164489">Phone <span class="cl-arrow">↗</span></a>
+          <a href="https://github.com/Abhinav2283" target="_blank" rel="noopener">GitHub <span class="cl-arrow">↗</span></a>
+          <a href="http://www.linkedin.com/in/srivastavabhinav28" target="_blank" rel="noopener">LinkedIn <span class="cl-arrow">↗</span></a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 Abhinav Srivastav</span>
+    <div class="footer-links">
+      <a href="https://github.com/Abhinav2283" target="_blank" rel="noopener">GitHub</a>
+      <a href="http://www.linkedin.com/in/srivastavabhinav28" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="mailto:toabhinav2008@gmail.com">Email</a>
+    </div>
+    <a href="#top" class="back-to-top" id="back-to-top">Back to top ↑</a>
+  </div>
+</footer>
+
+</div><!-- /#dev-view -->
+
+<div id="designer-view" class="view">
+
+<header class="d-hero">
+  <span class="crop crop-tl"></span><span class="crop crop-tr"></span>
+  <span class="crop crop-bl"></span><span class="crop crop-br"></span>
+  <div class="wrap">
+    <div class="d-eyebrow">based in delhi, india — open for design work <span class="reg-mark">◎</span></div>
+
+    <h1 class="d-kinetic" id="d-kinetic-title" aria-label="Abhinav Creates"></h1>
+
+    <div class="d-role-line"><span id="d-role-text"></span><span class="d-cursor-blink"></span></div>
+
+    <p class="d-hero-sub">Graphic designer who thinks in grids, type and colour before pixels. I turn a one-line brief into a brand mark, a poster, a feed — with a coder's attention to detail and a designer's eye for restraint.</p>
+
+    <div class="d-hero-cta">
+      <a href="#d-work" class="d-btn d-btn-primary">See the craft →</a>
+      <a href="#d-contact" class="d-btn d-btn-ghost">Let's talk</a>
+    </div>
+  </div>
+  <div class="d-scroll-hint"><div class="d-bar"></div>scroll</div>
+</header>
+
+<div class="d-marquee-band">
+  <div class="d-marquee-track" id="d-marquee-track"></div>
+</div>
+
+<section id="d-impact">
+  <div class="wrap">
+    <div class="d-label reveal">◎ impact</div>
+    <div class="d-stats-grid reveal">
+      <div class="d-stat-card">
+        <div class="d-stat-num" data-count="2">0</div>
+        <div class="d-stat-label">design projects: social media & campaign creative</div>
+      </div>
+      <div class="d-stat-card">
+        <div class="d-stat-num" data-count="6" data-suffix="+">0</div>
+        <div class="d-stat-label">design tools in the kit</div>
+      </div>
+      <div class="d-stat-card">
+        <div class="d-stat-num" data-count="2026">0</div>
+        <div class="d-stat-label">building a design practice alongside code</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="d-work">
+  <div class="wrap">
+    <div class="d-label reveal">◎ selected craft</div>
+    <h2 class="d-title reveal">Things I've designed</h2>
+    <p class="d-title-note reveal">Click a project to open the full case study.</p>
+
+    <div class="d-project-grid">
+      <div class="d-card reveal" data-project="social" tabindex="0" role="button" aria-haspopup="dialog">
+        <div class="d-card-art" data-art="social">
+          <svg viewBox="0 0 200 200" class="d-art-svg"><rect x="52" y="20" width="96" height="160" rx="18" class="art-frame"/><rect x="66" y="46" width="68" height="68" rx="10" class="art-c"/><circle cx="100" cy="80" r="18" class="art-m"/><rect x="66" y="128" width="68" height="10" class="art-y-block"/></svg>
+          <span class="d-card-view">View case study →</span>
+        </div>
+        <div class="d-card-body">
+          <div class="d-card-tag">Social media & event design</div>
+          <h3>Social Media Design — College Society</h3>
+          <p>Promotional posters, banners and social graphics for college events, built to a consistent branding system.</p>
+          <div class="d-tag-row"><span class="d-tag">Photoshop</span><span class="d-tag">Illustrator</span><span class="d-tag">Canva</span></div>
+        </div>
+      </div>
+
+      <div class="d-card reveal" data-project="ngo" tabindex="0" role="button" aria-haspopup="dialog">
+        <div class="d-card-art" data-art="ngo">
+          <svg viewBox="0 0 200 200" class="d-art-svg"><circle cx="100" cy="95" r="58" class="art-frame"/><path d="M100 68c-9-14-32-10-32 8 0 20 32 40 32 40s32-20 32-40c0-18-23-22-32-8z" class="art-m"/><rect x="70" y="150" width="60" height="10" rx="5" class="art-y-block"/></svg>
+          <span class="d-card-view">View case study →</span>
+        </div>
+        <div class="d-card-body">
+          <div class="d-card-tag">Awareness campaign</div>
+          <h3>Awareness Campaign Design — NGO</h3>
+          <p>Social posts, posters and campaign creatives designed to communicate an NGO's message clearly online and offline.</p>
+          <div class="d-tag-row"><span class="d-tag">Photoshop</span><span class="d-tag">Illustrator</span><span class="d-tag">Canva</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- project case-study modal -->
+<div id="d-project-modal" class="d-modal" aria-hidden="true" role="dialog" aria-modal="true">
+  <div class="d-modal-backdrop" data-close></div>
+  <div class="d-modal-panel">
+    <button class="d-modal-close" type="button" data-close aria-label="Close case study">✕</button>
+    <div class="d-modal-art"></div>
+    <div class="d-modal-tag"></div>
+    <h3 class="d-modal-title"></h3>
+    <ul class="d-modal-bullets"></ul>
+    <div class="d-tag-row d-modal-tools"></div>
+  </div>
+</div>
+
+<section id="d-craft">
+  <div class="wrap">
+    <div class="d-label reveal">◎ craft</div>
+    <h2 class="d-title reveal">What's on the palette</h2>
+    <div class="d-two-col reveal">
+      <div class="d-info-card">
+        <h3>Software</h3>
+        <p>Adobe Photoshop, Adobe Illustrator, Blender, CorelDRAW, Canva, Figma</p>
+        <p>MS Excel, Word & PowerPoint for decks and presentation design</p>
+      </div>
+      <div class="d-info-card">
+        <h3>Discipline</h3>
+        <p>Branding & identity, typography & colour theory, social media & campaign creatives, poster and print design, visual storytelling</p>
+        <p>A developer's habit of documenting design decisions and keeping files organised and reusable</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="d-process">
+  <div class="wrap">
+    <div class="d-label reveal">◎ process</div>
+    <h2 class="d-title reveal">How a brief becomes a design</h2>
+    <div class="d-timeline reveal">
+      <div class="d-tl-item">
+        <div class="d-tl-dot"></div>
+        <h3>Brief & reference</h3>
+        <div class="d-tl-date">Step 01</div>
+        <p>Understand the audience and constraints first — mood boards and references before any pixels.</p>
+      </div>
+      <div class="d-tl-item">
+        <div class="d-tl-dot"></div>
+        <h3>Type & grid</h3>
+        <div class="d-tl-date">Step 02</div>
+        <p>Lock the type scale and grid early so every later decision has a structure to sit inside.</p>
+      </div>
+      <div class="d-tl-item">
+        <div class="d-tl-dot"></div>
+        <h3>Colour & system</h3>
+        <div class="d-tl-date">Step 03</div>
+        <p>Build a small, deliberate palette and apply it consistently across every touchpoint.</p>
+      </div>
+      <div class="d-tl-item">
+        <div class="d-tl-dot"></div>
+        <h3>Proof & ship</h3>
+        <div class="d-tl-date">Step 04</div>
+        <p>Check at real scale — sleeve, screen, storefront — before calling anything final.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="d-contact" class="d-contact-section">
+  <div class="wrap">
+    <div class="d-label reveal">◎ contact</div>
+    <h2 class="d-contact-headline reveal">Got a brief?<br>Let's design it.</h2>
+    <div class="d-contact-links reveal">
+      <a href="mailto:toabhinav2008@gmail.com">toabhinav2008@gmail.com</a>
+      <a href="tel:+917042164489">+91 70421 64489</a>
+      <a href="https://github.com/Abhinav2283" target="_blank" rel="noopener">GitHub ↗</a>
+      <a href="http://www.linkedin.com/in/srivastavabhinav28" target="_blank" rel="noopener">LinkedIn ↗</a>
+    </div>
+  </div>
+</section>
+
+<footer class="d-footer">
+  <div class="wrap">
+    <span>© 2026 Abhinav Srivastav</span>
+    <span>Delhi, India</span>
+  </div>
+</footer>
+
+</div><!-- /#designer-view -->
+
+<script src="script.js"></script>
+</body>
+</html>
